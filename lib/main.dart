@@ -18,7 +18,7 @@ class RecipeApp extends StatelessWidget {
       title: "Okay Restaurant",
 
       // Custom Food Theme
-      //alisjhasijfafjajasiajwf
+      //new theme in main dart
       theme: ThemeData(
         useMaterial3: true,
 
