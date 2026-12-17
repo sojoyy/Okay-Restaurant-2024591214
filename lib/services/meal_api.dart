@@ -77,3 +77,6 @@ class MealApi {
     return meals.map((json) => Meal.fromJson(json)).toList();
   }
 }
+
+
+//this app is made by SOJOY TALUKDER.
