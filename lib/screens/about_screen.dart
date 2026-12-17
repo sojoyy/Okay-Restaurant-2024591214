@@ -33,7 +33,7 @@ class AboutScreen extends StatelessWidget {
 
               // Developer Name
               const Text(
-                'Developer: SOJOY GOLAM MOSTAFA',
+                'Name: SOJOY GOLAM MOSTAFA',
                 style: TextStyle(fontSize: 18),
                 textAlign: TextAlign.center,
               ),
