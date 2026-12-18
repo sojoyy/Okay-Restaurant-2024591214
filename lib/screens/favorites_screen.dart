@@ -101,7 +101,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                     contentPadding: const EdgeInsets.all(10),
 
                     leading: Image.network(
-                      meal.image,
+                      meal.errorbuilder,
                       width: 75,
                       height: 75,
                       fit: BoxFit.cover,
